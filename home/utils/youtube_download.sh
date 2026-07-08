@@ -9,4 +9,6 @@ then
     exit 1
 fi
 
-yt-dlp -o '%(title)s.%(ext)s' --sub-format srt --write-subs --embed-subs --yes-playlist --merge-output-format mkv "$1"
+yt-dlp -f "bestvideo+bestaudio/best" \
+    -o '%(title)s.%(ext)s' --sub-langs "en" --sub-format srt --write-subs \
+    --yes-playlist --merge-output-format mkv "$1"
