@@ -10,5 +10,5 @@ then
 fi
 
 yt-dlp -f "bestvideo+bestaudio/best" \
-    -o '%(title)s.%(ext)s' --sub-langs "en" --sub-format srt --write-subs \
+    -o '%(title)s.%(ext)s' --sub-langs "en,pt" --sub-format "srt/best" --write-subs \
     --yes-playlist --merge-output-format mkv "$1"
